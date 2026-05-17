@@ -1,0 +1,375 @@
+/* ============================
+        font style
+============================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Podkova:wght@400..800&display=swap');
+
+/* ============================
+        common css start
+============================ */
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin: 0 auto;
+    width: 1280px;
+}
+.flex-box{
+    display: flex;
+}
+ul,ol,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+/* ============================
+        common css end
+============================ */
+/* ============================
+        nav part start
+============================ */
+nav{
+    background-color: #FAE3B6;
+}
+nav{
+    padding-top: 47px;
+    padding-bottom: 23px;
+    background-color: #FAE3B6;
+}
+nav .container{
+    align-items: center;
+    justify-content: center;
+}
+.logo-part{
+    width: 20%;
+}
+.menu-part{
+    width: 50%;
+}
+.menu-part ul{
+    gap: 59px;
+    justify-content: center;
+}
+.navbar-collapse ul li a{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #000000;
+}
+.navbar-nav{
+    gap: 30px;
+}
+.menu-part ul li a{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #000000;
+}
+.button-part{
+    width: 30%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.button-part a{
+    width: 121px;
+    background-color: #FDBB57;
+    padding: 11px 12px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #050505;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    transition: .8s;
+}
+.button-part a:hover{
+    background-color: transparent;
+    border: 1px solid #FFD687;
+    box-shadow: 0px 4px 4px 0px #00000040;
+    -webkit-box-shadow: 0px 4px 4px 0px #00000040;
+    -moz-box-shadow: 0px 4px 4px 0px #00000040;
+}
+.navbar .d-flex{
+    width: 30%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.navbar button{
+    width: 121px;
+    background-color: #FDBB57;
+    padding: 11px 12px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #050505;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    transition: .8s;
+}
+.navbar button:hover{
+    background-color: transparent;
+    border: 1px solid #FFD687;
+    color: #050505;
+    box-shadow: 0px 4px 4px 0px #00000040;
+    -webkit-box-shadow: 0px 4px 4px 0px #00000040;
+    -moz-box-shadow: 0px 4px 4px 0px #00000040;
+}
+/* ============================
+        nav part end
+============================ */
+/* ============================
+        banner part start
+============================ */
+.banner{
+    padding-top: 100px;
+    padding-bottom: 102px;
+    background-color: #FAE3B6;
+}
+.banner-text h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 64px;
+}
+.banner-text p{
+    margin-top: 38px;
+    margin-bottom: 76px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+}
+.banner-text a{
+    padding: 25px 91px;
+    background-color: #000000;
+    border-radius: 10px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #ffffff;
+
+}
+/* ============================
+        banner part end
+============================ */
+/* ============================
+        collection part start
+============================ */
+.collection{
+    padding-top: 217px;
+    padding-bottom: 188px;
+}
+.collection h2{
+    margin-bottom: 106px;
+    text-align: center;
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 700;
+    font-size: 64px;
+}
+.cart-box{
+    justify-content: space-between;
+    align-items: center;
+}
+.cart-box .cart{
+    position: relative;
+    overflow: hidden;
+    width: 350px;
+    height: 402px;
+}
+.cart-box .cart img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.cart-box .cart .overlay{
+    padding: 300px 21px 44px 21px;;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    transition: .5s;
+}
+.cart-box .cart:hover .overlay{
+    top: 0;
+}
+.cart-box .cart .overlay a{
+    padding: 10px 108px;
+    background-color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #000000;
+    border-radius: 20px;
+}
+/* ============================
+        collection part end
+============================ */
+/* ============================
+        fashion part start
+============================ */
+.fashion .container{
+    justify-content: space-between;
+}
+.fashion .fashion_img{
+    width: 660px;
+    height: 686px;
+    z-index: 1;
+}
+.fashion .fashion_img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-left-radius: 150px;
+}
+.fashion .fashion_text{
+    position: relative;
+}
+.fashion .fashion_text h3{
+    margin-top: 51px;
+    margin-bottom: 63px;
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #000000;
+}
+.fashion .fashion_text h4{
+    width: 443px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #000000;
+}
+.fashion .fashion_text .fashion_textbox{
+    left: -290px;
+    bottom: -185px;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 72px 52px;
+    background: #FEECC8;
+    border-radius: 20px;
+    text-align: center;
+}
+.fashion .fashion_text .fashion_textbox .fashion_textboxtext{
+    width: 185px;
+}
+.fashion .fashion_text .fashion_textbox .fashion_textboxtext p{
+    font-family: "Podkova", serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #000000;
+    text-align: center;
+}
+.fashion .fashion_text .fashion_textbox .fashion_textboxtext span{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+    color: #000000;
+    text-align: center;
+}
+.fashion .fashion_text .fashion_textbox .fashion_textboxtext:nth-child(2){
+    padding: 0px 55px;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+}
+/* ============================
+        fashion part end
+============================ */
+/* ============================
+        product part start
+============================ */
+.product{
+    margin-top: 335px;
+    padding-top: 56px;
+    padding-bottom: 191px;
+    background: #CFA485;
+}
+.product_text{
+    width: 40%;
+}
+.Product_text h3{
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #fff;
+}
+.Product_text p{
+    margin-top: 43px;
+    margin-bottom: 50px;
+    width: 437px;
+    font-family: "Frank Ruhl Libre", serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #fff;
+}
+.Product_text a{
+    padding: 25px 86px;
+    background: #000000;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #fff;
+    border-radius: 10px;
+}
+.product_cart{
+    width: 60%;
+    gap: 31px;
+}
+.product_cart .pcart{
+    width: 366px;
+}
+.product_cart .pimg{
+    height: 424px;
+}
+.product_cart .pimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+}
+.pimgtext{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 22px;
+    background: white;
+}
+.pimgtext .pstar{
+    gap: 8px;
+}
+.pimgtext .pstar i{
+    font-size: 20px;
+    color: #FFAF37;
+}
+.pimgtext p:nth-child(2){
+    margin-top: 12px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #000000;
+}
+.pimgtext .pamount{
+    gap: 31px;
+}
+.pimgtext .pamount p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #C4C4C4;
+}
+.pimgtext .pamount span{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #000000;
+}
+/* ============================
+        product part end
+============================ */
